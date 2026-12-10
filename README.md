@@ -1,26 +1,28 @@
 <div align="center">
 
 <!-- Banner em pixel art (mesma arte do portfólio) -->
-<a href="https://erickson45.github.io/Meu-Portifolio/"><img src="assets/banner.png" alt="Erickson Queiroz · DevOps, SRE e AIOps · banner em pixel art com o mini-Erickson no sertão à noite" width="100%"/></a>
+<a href="https://erickson45.github.io/Meu-Portifolio/"><img src="assets/banner.png" alt="Erickson Queiroz · automação, infra e monitoramento · banner em pixel art com o mini-Erickson no sertão à noite" width="100%"/></a>
 
 <!-- Efeito de Digitação -->
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=20&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=900&lines=Analista+de+Aplica%C3%A7%C3%A3o+e+Infraestrutura+%40+Softplan;DevOps+%2B+SRE+%2B+AIOps;Docker+%7C+Kubernetes+%7C+Python+%7C+Zabbix;Transformando+opera%C3%A7%C3%A3o+em+automa%C3%A7%C3%A3o" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=20&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=900&lines=Oxe%2C+bora+automatizar%3F+%F0%9F%8C%B5;Automa%C3%A7%C3%A3o+de+rotinas+%7C+Infra+%7C+Monitoramento;Python+%7C+Zabbix+%7C+Docker+%7C+IA;Fez+duas+vezes+na+m%C3%A3o%3F+Vira+script." alt="Typing SVG" />
 
 </div>
 
 ---
 
-## 👨‍💻 Sobre mim
+## 👋 Oxente, chegue!
 
-Sou **Analista de Aplicação e Infraestrutura na Softplan**, com foco em **DevOps, SRE e AIOps**. Opero ambientes críticos que geram de **5 a 7 mil alertas por dia** e construo automações de ponta a ponta para reduzir toil, acelerar a resposta a incidentes e garantir o SLA.
+Sou o **Erickson**, potiguar de São Miguel/RN e **Analista de Aplicação e Infraestrutura na Softplan**.
 
-Minha trajetória começou na linha de frente: suporte técnico, redes, NOC e monitoramento. Foi vivendo os gargalos da operação que passei a transformar processos manuais em soluções automatizadas, conteinerizadas e observáveis.
+Meu negócio é **automatizar rotina**. Se uma tarefa se repete, eu já fico de olho pensando em como ela pode se fazer sozinha. Trabalho no meio da infra e do monitoramento, com **5 a 7 mil alertas por dia**, e é ali que eu acho o que dá pra facilitar: abrir chamado, triar alerta, gerar relatório, diagnosticar incidente.
 
-> 🎯 **Meu foco:** reduzir trabalho manual, padronizar processos e melhorar a confiabilidade dos sistemas com automação, observabilidade e IA aplicada à operação.
+Comecei na linha de frente (suporte, redes e NOC), então sei bem o que é fazer na mão o que um script faz em segundos. Hoje uso **Python, APIs, IA** e um tanto de teimosia pra devolver tempo pro time.
+
+> 🌵 **Minha regra:** fez duas vezes na mão? Na terceira já é automação.
 
 ---
 
-## 📈 Resultados
+## 📈 O que a automação já entregou
 
 <table align="center" style="border: none;">
   <tr>
@@ -43,7 +45,21 @@ Minha trajetória começou na linha de frente: suporte técnico, redes, NOC e mo
 
 <div align="center">
 
-### ⚙️ DevOps, Containers e Infraestrutura
+### 🤖 Automação e Integrações
+![Python](https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=00E5FF)
+![FastAPI](https://img.shields.io/badge/FastAPI-0F172A?style=for-the-badge&logo=fastapi&logoColor=00E5FF)
+![Flask](https://img.shields.io/badge/Flask-0F172A?style=for-the-badge&logo=flask&logoColor=00E5FF)
+![Microsoft Graph](https://img.shields.io/badge/Microsoft_Graph-0F172A?style=for-the-badge&logo=microsoft&logoColor=00E5FF)
+![Azure AD](https://img.shields.io/badge/Azure_AD_/_OAuth2-0F172A?style=for-the-badge&logo=microsoftazure&logoColor=00E5FF)
+![Power Automate](https://img.shields.io/badge/Power_Automate-0F172A?style=for-the-badge&logo=powerautomate&logoColor=00E5FF)
+![Ollama](https://img.shields.io/badge/Ollama_/_LLMs-0F172A?style=for-the-badge&logo=ollama&logoColor=00E5FF)
+
+### 📡 Monitoramento e Observabilidade
+![Zabbix](https://img.shields.io/badge/Zabbix-0F172A?style=for-the-badge&logo=zabbix&logoColor=00E5FF)
+![Grafana](https://img.shields.io/badge/Grafana-0F172A?style=for-the-badge&logo=grafana&logoColor=00E5FF)
+![Prometheus](https://img.shields.io/badge/Prometheus-0F172A?style=for-the-badge&logo=prometheus&logoColor=00E5FF)
+
+### ⚙️ Infra e Containers
 ![Linux](https://img.shields.io/badge/Linux-0F172A?style=for-the-badge&logo=linux&logoColor=00E5FF)
 ![Docker](https://img.shields.io/badge/Docker-0F172A?style=for-the-badge&logo=docker&logoColor=00E5FF)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-0F172A?style=for-the-badge&logo=kubernetes&logoColor=00E5FF)
@@ -52,31 +68,17 @@ Minha trajetória começou na linha de frente: suporte técnico, redes, NOC e mo
 ![Git](https://img.shields.io/badge/Git-0F172A?style=for-the-badge&logo=git&logoColor=00E5FF)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0F172A?style=for-the-badge&logo=githubactions&logoColor=00E5FF)
 
-### 📨 Filas, Dados e Processamento Assíncrono
+### 📨 Filas e Dados
 ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-0F172A?style=for-the-badge&logo=rabbitmq&logoColor=00E5FF)
 ![Redis](https://img.shields.io/badge/Redis-0F172A?style=for-the-badge&logo=redis&logoColor=00E5FF)
 ![Celery](https://img.shields.io/badge/Celery-0F172A?style=for-the-badge&logo=celery&logoColor=00E5FF)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0F172A?style=for-the-badge&logo=postgresql&logoColor=00E5FF)
 
-### 📡 Observabilidade e AIOps
-![Zabbix](https://img.shields.io/badge/Zabbix-0F172A?style=for-the-badge&logo=zabbix&logoColor=00E5FF)
-![Grafana](https://img.shields.io/badge/Grafana-0F172A?style=for-the-badge&logo=grafana&logoColor=00E5FF)
-![Prometheus](https://img.shields.io/badge/Prometheus-0F172A?style=for-the-badge&logo=prometheus&logoColor=00E5FF)
-![Ollama](https://img.shields.io/badge/Ollama_/_LLMs-0F172A?style=for-the-badge&logo=ollama&logoColor=00E5FF)
-![Power Automate](https://img.shields.io/badge/Power_Automate-0F172A?style=for-the-badge&logo=powerautomate&logoColor=00E5FF)
-
-### 💻 Desenvolvimento e Integrações
-![Python](https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=00E5FF)
-![FastAPI](https://img.shields.io/badge/FastAPI-0F172A?style=for-the-badge&logo=fastapi&logoColor=00E5FF)
-![Flask](https://img.shields.io/badge/Flask-0F172A?style=for-the-badge&logo=flask&logoColor=00E5FF)
-![Microsoft Graph](https://img.shields.io/badge/Microsoft_Graph-0F172A?style=for-the-badge&logo=microsoft&logoColor=00E5FF)
-![Azure AD](https://img.shields.io/badge/Azure_AD_/_OAuth2-0F172A?style=for-the-badge&logo=microsoftazure&logoColor=00E5FF)
-
 </div>
 
 ---
 
-## 📌 Projetos em Destaque
+## 📌 Projetos (tudo que eu fiz pra parar de fazer na mão)
 
 <table align="center" style="border: none;">
   <tr>
@@ -91,15 +93,15 @@ Minha trajetória começou na linha de frente: suporte técnico, redes, NOC e mo
       <a href="https://github.com/Erickson45/sre-copilot"><img src="https://img.shields.io/badge/GitHub-SRE--Copilot-0F172A?style=for-the-badge&logo=github&logoColor=00E5FF" /></a>
     </td>
     <td width="33%" valign="top">
-      <h3>🌐 Nativy</h3>
-      <p>Projeto open-source de videochamadas via <b>WebRTC</b> com tradução simultânea por IA 100% local (Whisper + Ollama + gTTS), pensado para entrevistas e reuniões técnicas em outro idioma.</p>
-      <a href="https://github.com/Erickson45/nativy"><img src="https://img.shields.io/badge/GitHub-Nativy-0F172A?style=for-the-badge&logo=github&logoColor=00E5FF" /></a>
+      <h3>🎬 Fábrica de Shorts</h3>
+      <p>Linha de produção de YouTube Shorts que roda sozinha: roteiro com <b>IA local (Ollama)</b>, narração offline, montagem no <b>FFmpeg</b> e upload pela <b>YouTube API</b>. Eu só reviso e aprovo.</p>
+      <a href="https://github.com/Erickson45/fabrica-de-shorts"><img src="https://img.shields.io/badge/GitHub-F%C3%A1brica_de_Shorts-0F172A?style=for-the-badge&logo=github&logoColor=00E5FF" /></a>
     </td>
   </tr>
   <tr>
     <td width="33%" valign="top">
       <h3>🐉 RPG IA</h3>
-      <p>RPG em pixel art no navegador para aprender IA: <b>1.014 perguntas</b>, 18 classes e multijogador em tempo real (<b>Flask, SQLite, WebSockets, Canvas</b>). Hospedado e operado por mim em VM Linux com Nginx, Gunicorn, HTTPS, systemd e fail2ban.</p>
+      <p>RPG em pixel art no navegador para aprender IA: <b>1.014 perguntas</b>, 18 classes e multijogador em tempo real (<b>Flask, SQLite, WebSockets, Canvas</b>). Já rodou numa VM Linux minha com Nginx, Gunicorn, HTTPS, systemd e fail2ban (os scripts de deploy estão no repo).</p>
       <a href="https://github.com/Erickson45/RPG-IA"><img src="https://img.shields.io/badge/GitHub-RPG--IA-0F172A?style=for-the-badge&logo=github&logoColor=00E5FF" /></a>
     </td>
     <td width="33%" valign="top">
@@ -108,9 +110,9 @@ Minha trajetória começou na linha de frente: suporte técnico, redes, NOC e mo
       <a href="https://github.com/Erickson45/pc-estribado"><img src="https://img.shields.io/badge/GitHub-PC--Estribado-0F172A?style=for-the-badge&logo=github&logoColor=00E5FF" /></a>
     </td>
     <td width="33%" valign="top">
-      <h3>🕹️ Portfólio interativo</h3>
-      <p>Terminal que aceita comandos, mascote em pixel art desenhado por código, minigame de plantão no NOC e diagrama interativo do Atlas. HTML/CSS/JS puro com <b>CI de qualidade</b> (html-validate, links e Lighthouse).</p>
-      <a href="https://erickson45.github.io/Meu-Portifolio/"><img src="https://img.shields.io/badge/Abrir-Portf%C3%B3lio-0F172A?style=for-the-badge&logo=githubpages&logoColor=00E5FF" /></a>
+      <h3>📡 Radar de Vagas</h3>
+      <p>Junta as vagas da Gupy, Remotar, Trampos e Remotive numa tela só e procura vaga nova <b>a cada 1 minuto</b>, com filtro por área e controle das candidaturas. Python + Flask, um arquivo só.</p>
+      <a href="https://github.com/Erickson45/buscador-de-vagas"><img src="https://img.shields.io/badge/GitHub-Radar_de_Vagas-0F172A?style=for-the-badge&logo=github&logoColor=00E5FF" /></a>
     </td>
   </tr>
 </table>
@@ -169,7 +171,7 @@ Minha trajetória começou na linha de frente: suporte técnico, redes, NOC e mo
 
 ---
 
-## 🌐 Estabeleça Conexão
+## 🤝 Bora trocar uma ideia?
 
 <div align="center">
 
@@ -179,7 +181,7 @@ Minha trajetória começou na linha de frente: suporte técnico, redes, NOC e mo
 
 <br><br>
 
-<h3 align="center"><i>"Transformando problemas operacionais complexos em soluções automatizadas, escaláveis e inteligentes."</i></h3>
-<p align="center"><code style="color: #00E5FF; background: #0F172A; padding: 6px 12px; border-radius: 6px;">root@ops:~$ automate --reduce-toil --success</code></p>
+<h3 align="center"><i>"Se dá pra automatizar, pode deixar comigo. 🌵"</i></h3>
+<p align="center"><code style="color: #00E5FF; background: #0F172A; padding: 6px 12px; border-radius: 6px;">root@sertao:~$ automate --rotina --bora</code></p>
 
 </div>
