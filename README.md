@@ -29,11 +29,11 @@ Comecei na linha de frente (suporte, redes e NOC), então sei bem o que é fazer
     <td valign="top">
       <ul>
         <li>⏱️ <b>-60%</b> no tempo de abertura de chamados com o Atlas (de 20 para 8 min)</li>
-        <li>🧠 Diagnóstico de incidentes em <b>~2 minutos</b> com a A.I.D.A. (RAG + LLM local)</li>
-        <li>🚨 Visualização de alertas preparada para crises com <b>+10 mil alertas simultâneos</b></li>
-        <li>👥 Plataforma interna usada por <b>20 analistas</b>, processando <b>~5 mil alertas/dia</b></li>
+        <li>🧠 Diagnóstico de incidentes em <b>~2 minutos</b> com a A.I.D.A., assistente do Atlas (RAG + LLM local)</li>
+        <li>🚨 Painel do Atlas estável em crises com <b>+10 mil alertas simultâneos</b></li>
+        <li>👥 Atlas usado por <b>20 analistas</b>, processando <b>~5 mil alertas/dia</b>, até out/2026. A ideia foi levada para outro sistema da empresa, que mantenho hoje</li>
         <li>📉 <b>-10 a 15 min</b> no tempo médio de tratamento de incidentes</li>
-        <li>📊 <b>+20 h/mês</b> de relatórios manuais eliminadas na Brisanet</li>
+        <li>📊 <b>2 a 3 h por dia</b> de relatórios manuais eliminadas na Brisanet (mais de 40 h/mês)</li>
       </ul>
     </td>
   </tr>
@@ -84,7 +84,7 @@ Comecei na linha de frente (suporte, redes e NOC), então sei bem o que é fazer
   <tr>
     <td width="33%" valign="top">
       <h3>🛰️ Atlas — Zabbix / AIOps</h3>
-      <p>Módulo sanitizado da plataforma interna de AIOps que criei na Softplan: ingestão e cache de alertas do Zabbix, correlação, auto-atribuição de incidentes e dashboard em tempo real. Em produção com <b>Docker, Nginx, PostgreSQL, Redis e Celery</b>.</p>
+      <p>Módulo sanitizado da plataforma interna de AIOps que criei na Softplan: ingestão e cache de alertas do Zabbix, correlação, auto-atribuição de incidentes e dashboard em tempo real. Rodou em produção até out/2026 com <b>Docker, Nginx, PostgreSQL, Redis e Celery</b>, e a ideia foi levada para outro sistema da empresa, que mantenho hoje.</p>
       <a href="https://github.com/Erickson45/Atlas-Zabbix"><img src="https://img.shields.io/badge/GitHub-Atlas--Zabbix-0F172A?style=for-the-badge&logo=github&logoColor=00E5FF" /></a>
     </td>
     <td width="33%" valign="top">
@@ -124,12 +124,14 @@ Comecei na linha de frente (suporte, redes e NOC), então sei bem o que é fazer
 | Período | Cargo | Empresa |
 |---|---|---|
 | Mai/2026 – atual | Analista de Aplicação e Infraestrutura | Softplan |
-| Out/2025 – Mai/2026 | Técnico de Infraestrutura | Softplan |
+| Out/2025 – Abr/2026 | Técnico de Infraestrutura | Softplan |
 | Out/2024 – Set/2025 | Analista de Telecomunicações | Brisanet |
-| Mai/2024 – Set/2024 | Analista de NOC | MDSYSTEMS |
-| Set/2023 – Mai/2024 | Analista de Suporte Técnico | Tivit |
-| Out/2021 – Out/2022 | Técnico de Instalação → Técnico de TI | Telecardio |
-| Nov/2019 – Dez/2020 | Suporte Técnico de Redes | Brisanet |
+| Mai/2024 – Set/2024 | Analista de Suporte (NOC) | Md Non Stop Business |
+| Set/2023 – Mai/2024 | Técnico de Suporte | Tivit |
+| Jun/2023 – Jul/2023 | Analista de Suporte Técnico | Stefanini |
+| Out/2022 – Mai/2023 | Estagiário de Suporte Técnico | DBCorp |
+| Out/2021 – Out/2022 | Suporte Técnico ao Cliente | Telecárdio |
+| Nov/2019 – Dez/2020 | Auxiliar de Suporte Técnico | Brisanet |
 
 ---
 
