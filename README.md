@@ -109,11 +109,6 @@ Comecei na linha de frente (suporte, redes e NOC), então sei bem o que é fazer
       <p>App desktop open source de manutenção do Windows: limpeza, saúde do sistema, drivers e atualizações numa janela só, usando só ferramentas oficiais. Atualização automática com <b>verificação SHA-256</b> e zero telemetria.</p>
       <a href="https://github.com/Erickson45/pc-estribado"><img src="https://img.shields.io/badge/GitHub-PC--Estribado-0F172A?style=for-the-badge&logo=github&logoColor=00E5FF" /></a>
     </td>
-    <td width="33%" valign="top">
-      <h3>📡 Radar de Vagas</h3>
-      <p>Junta as vagas da Gupy, Remotar, Trampos e Remotive numa tela só e procura vaga nova <b>a cada 1 minuto</b>, com filtro por área e controle das candidaturas. Python + Flask, um arquivo só.</p>
-      <a href="https://github.com/Erickson45/buscador-de-vagas"><img src="https://img.shields.io/badge/GitHub-Radar_de_Vagas-0F172A?style=for-the-badge&logo=github&logoColor=00E5FF" /></a>
-    </td>
   </tr>
 </table>
 
