@@ -82,6 +82,15 @@ Comecei na linha de frente (suporte, redes e NOC), então sei bem o que é fazer
 
 <table align="center" style="border: none;">
   <tr>
+    <td colspan="3" valign="top">
+      <h3>🐉 Leviatã Monitor <sub>(em desenvolvimento)</sub></h3>
+      <a href="https://github.com/Erickson45/leviata-monitor"><img src="https://raw.githubusercontent.com/Erickson45/leviata-monitor/main/imagens/inicio.png" alt="Tela inicial do Leviatã Monitor" width="420" align="right" /></a>
+      <p>Meu projeto do momento: um painel em português para cuidar de computadores e servidores. Instale o <b>agente</b>, digite um código e configure o resto por lá.</p>
+      <p>Monitoramento de <b>Windows e Linux</b>, alertas em forma de frase, acesso remoto, ações na máquina e avisos por <b>webhook, Telegram e e-mail</b> em um lugar só. Com o SRE-Copilot, uma <b>IA local</b> explica cada alerta. O código é fechado; a apresentação está aberta.</p>
+      <a href="https://github.com/Erickson45/leviata-monitor"><img src="https://img.shields.io/badge/Conhecer-Leviat%C3%A3_Monitor-0F172A?style=for-the-badge&logo=github&logoColor=00E5FF" alt="Conhecer o Leviatã Monitor" /></a>
+    </td>
+  </tr>
+  <tr>
     <td width="33%" valign="top">
       <h3>🛰️ Atlas — Zabbix / AIOps</h3>
       <p>Módulo sanitizado da plataforma interna de AIOps que criei na Softplan: ingestão e cache de alertas do Zabbix, correlação, auto-atribuição de incidentes e dashboard em tempo real. Rodou em produção até out/2026 com <b>Docker, Nginx, PostgreSQL, Redis e Celery</b>, e a ideia foi levada para outro sistema da empresa, que mantenho hoje.</p>
@@ -89,7 +98,7 @@ Comecei na linha de frente (suporte, redes e NOC), então sei bem o que é fazer
     </td>
     <td width="33%" valign="top">
       <h3>🤖 SRE-Copilot</h3>
-      <p>AIOps Incident Gateway: recebe webhooks do Zabbix/Prometheus, cruza o alerta com runbooks via <b>RAG</b> e usa um <b>LLM local (Ollama)</b> para entregar diagnóstico e comandos de mitigação no chat do time. Sobe com <b>Docker Compose</b>.</p>
+      <p>Recebe o alerta por webhook, acha o runbook certo com <b>RAG</b> e explica o problema com <b>IA local (Ollama)</b>. Os comandos vêm do runbook, e nada é executado sozinho. Sobe com <b>Docker Compose</b>.</p>
       <a href="https://github.com/Erickson45/sre-copilot"><img src="https://img.shields.io/badge/GitHub-SRE--Copilot-0F172A?style=for-the-badge&logo=github&logoColor=00E5FF" /></a>
     </td>
     <td width="33%" valign="top">
