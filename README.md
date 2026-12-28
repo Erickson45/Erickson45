@@ -84,7 +84,7 @@ Comecei na linha de frente (suporte, redes e NOC), então sei bem o que é fazer
   <tr>
     <td colspan="3" valign="top">
       <h3>🐉 Leviatã Monitor <sub>(em desenvolvimento)</sub></h3>
-      <a href="https://github.com/Erickson45/leviata-monitor"><img src="https://raw.githubusercontent.com/Erickson45/leviata-monitor/main/imagens/inicio.png" alt="Tela inicial do Leviatã Monitor" width="420" align="right" /></a>
+      <a href="https://github.com/Erickson45/leviata-monitor"><img src="https://raw.githubusercontent.com/Erickson45/leviata-monitor/main/imagens/inicio.png" alt="Tela inicial do Leviatã Monitor" width="100%" /></a>
       <p>Meu projeto do momento: um painel em português para cuidar de computadores e servidores. Instale o <b>agente</b>, digite um código e configure o resto por lá.</p>
       <p>Monitoramento de <b>Windows e Linux</b>, alertas em forma de frase, acesso remoto, ações na máquina e avisos por <b>webhook, Telegram e e-mail</b> em um lugar só. Com o SRE-Copilot, uma <b>IA local</b> explica cada alerta. O código é fechado; a apresentação está aberta.</p>
       <a href="https://github.com/Erickson45/leviata-monitor"><img src="https://img.shields.io/badge/Conhecer-Leviat%C3%A3_Monitor-0F172A?style=for-the-badge&logo=github&logoColor=00E5FF" alt="Conhecer o Leviatã Monitor" /></a>
