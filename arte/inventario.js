@@ -1,0 +1,14 @@
+H=112;var P={k:'#0A0F26',w:'#F8FAFC',s:'#CBD5E1',g:'#64748B',b:'#3B82F6',B:'#1D4ED8',y:'#FDE047',Y:'#F59E0B',r:'#EF4444',R:'#991B1B',c:'#22D3EE',C:'#0E7490',v:'#A78BFA',V:'#6D28D9',m:'#92400E',M:'#5B2B12',e:'#34D399',E:'#15803D'};
+var I=[
+['ESPADA DE PYTHON','AUTOMATIZA O QUE SE REPETE',["..............ww","............wsw.","...........wsbw.","..........wsbw..",".........wsbw...","........wsbw....",".......wsbw.....","......wsbw......",".yy..wsbw.......",".yYywsbw........","..yYybw.........","...yYy..........","..mmyYy.........",".mMm.yYy........","mMm...yy........","mm.............."]],
+['RADAR ZABBIX','ENXERGA O ALERTA PRIMEIRO',[".....gggggg.....","...ggEEEEEEgg...","..gEEEEeEEEEcg..",".gEEEEEeEEEcEEg.",".gEEeeeeeecEEEg.","gEEeEEEeEcEeEEEg","gEEeEEEecEEeErEg","gEeEEEEwEEEEeEEg","geeeeeeeeeeeeeeg","gEeEEEEeEEEEeEEg","gEEeErEeEEEeEEEg",".gEeEEEeEEEeEEg.",".gEEeeeeeeeEEEg.","..gEEEEeEEEEEg..","...ggEEEEEEgg...",".....gggggg....."]],
+['NAVIO DOCKER','LEVA TUDO PRA QUALQUER LUGAR',["................",".......ccc......",".......cCc......","...ccc.ccc......","...cCc.cCc......","...ccc.ccc.ccc..",".cccccccccccCc..",".cCccCccCccccc..",".ccccccccccccc..","bbbbbbbbbbbbbbbb",".bBBBBBBBBBBBBb.",".bBwBBwBBwBBBb..","..bBBBBBBBBBb...","c..bbbbbbbbb..c.",".cc..cc..cc.cc..","...cc..cc..c...."]],
+['GRIMÓRIO DA IA LOCAL','EXPLICA O PROBLEMA',["................","..VVVVVVVVVVVV..",".VvvvvvvvvvvvVw.",".VvvvvyvvvvvvVw.",".VvvvvyvvvvvvVw.",".VvvyyyyyvvvvVw.",".VvvvvyvvvvvvVw.",".VvvvvyvvyvvvVw.",".VvvvvvvyyyvvVw.",".VvvvvvvvyvvvVw.",".VvvvvvvvvvvvVw.",".VVVVVVVVVVVVVw.",".Vwwwwwwwwwwwww.",".Vssssssssssssw.","..VVVVVVVVVVVV..","................"]],
+['TIMÃO KUBERNETES','AINDA SUBINDO DE NÍVEL',[".......bb.......",".......bb.......","..bb.bbbbbb.bb..","..bbbb.bb.bbbb..","...bb..bb..bb...","..bbbb.bb.bbbb..","..b..bbwwbb..b..","bbbbbbwwwwbbbbbb","bbbbbbwwwwbbbbbb","..b..bbwwbb..b..","..bbbb.bb.bbbb..","...bb..bb..bb...","..bbbb.bb.bbbb..","..bb.bbbbbb.bb..",".......bb.......",".......bb......."]],
+['BAÚ POSTGRESQL','GUARDA TUDO EM ORDEM',["................","...mmmmmmmmmm...","..mYmmmmmmmmYm..",".mmYmmmmmmmmYmm.",".mmYmmmmmmmmYmm.",".mmYmmmmmmmmYmm.",".MMYMMMMMMMMYMM.",".YYYYYYyyYYYYYY.",".mmYmmyMMymmYmm.",".mmYmmyMMymmYmm.",".mmYmmmyymmmYmm.",".mmYmmmmmmmmYmm.",".mmYmmmmmmmmYmm.",".MMYMMMMMMMMYMM.",".MMMMMMMMMMMMMM.","................"]]];
+var N=I.length*18;
+function quadro(f){
+  var a=Math.floor(f/18),k=f%18;r(0,0,W,H,'#0B1030');caixa(4,4,W-8,H-8,'#0D1338');txt('INVENTÁRIO',14,12,'#22D3EE');txt('6 ITENS EQUIPADOS',W-14-larg('6 ITENS EQUIPADOS'),12,'#64748B');
+  I.forEach(function(it,i){var x=14+i*50,on=i===a;r(x,24,42,42,on?'#22D3EE':'#2A3670');r(x+1,25,40,40,on?'#16245C':'#111A45');mapa(x+5,29-(on&&k%8<4?1:0),it[2],P,2);if(on)[[0,0],[40,0],[0,40],[40,40]].forEach(function(c){r(x-1+c[0],23+c[1],4,4,'#FFFFFF');});});
+  txt(I[a][0].slice(0,1+k*3),14,75,'#FFFFFF',2);txt(I[a][1],14,95,'#FDE68A');
+}

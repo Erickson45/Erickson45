@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- Banner em pixel art (mesma arte do portfólio) -->
-<a href="https://erickson45.github.io/Meu-Portifolio/"><img src="assets/banner.png" alt="Erickson Queiroz · automação, infra e monitoramento · banner em pixel art com o mini-Erickson no sertão à noite" width="100%"/></a>
+<!-- Pixel art feita em código: veja a pasta arte/ -->
+<a href="https://erickson45.github.io/Meu-Portifolio/"><img src="assets/batalha.gif" alt="Batalha de RPG em pixel art: às 3 da manhã aparece uma tempestade de 10 mil alertas. Entre fazer na mão e automatizar, Erickson escolhe automatizar, invoca o Leviatã e resolve a crise. O sol nasce no sertão. Fez duas vezes na mão? Na terceira é automação." width="100%"/></a>
 
 <a href="https://erickson45.github.io/Meu-Portifolio/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-0F172A?style=for-the-badge&logo=html5&logoColor=00E5FF" alt="Portfólio"/></a> <a href="https://www.linkedin.com/in/erickson-queiroz/"><img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=00E5FF" alt="LinkedIn"/></a> <a href="mailto:erickson.queiroz65@gmail.com"><img src="https://img.shields.io/badge/E--mail-0F172A?style=for-the-badge&logo=gmail&logoColor=00E5FF" alt="E-mail"/></a>
 
@@ -15,9 +15,13 @@ Meu negócio é **automatizar rotina**. Trabalho no meio da infra e do monitoram
 
 Comecei na linha de frente (suporte, redes e NOC), então sei bem o que é fazer na mão o que um script faz em segundos. Hoje uso **Python, APIs, IA** e um tanto de teimosia pra devolver tempo pro time.
 
-> 🌵 **Minha regra:** fez duas vezes na mão? Na terceira já é automação.
+## ⚔️ Ficha do personagem
 
-## 📈 O que a automação já entregou
+<img src="assets/ficha.gif" alt="Ficha de RPG do Erickson com os resultados da automação. Os números estão em texto logo abaixo." width="100%"/>
+
+<details>
+<summary><b>O que cada número quer dizer</b></summary>
+<br>
 
 | Resultado | O que mudou |
 |:---:|---|
@@ -27,7 +31,9 @@ Comecei na linha de frente (suporte, redes e NOC), então sei bem o que é fazer
 | **20 analistas** | usaram o Atlas até out/2026. A ideia foi levada para outro sistema da empresa, que mantenho hoje |
 | **2 a 3 h por dia** | de relatórios manuais eliminadas na Brisanet |
 
-## 📌 Projetos
+</details>
+
+## 🗺️ Missões
 
 <table>
   <tr>
@@ -77,7 +83,9 @@ Comecei na linha de frente (suporte, redes e NOC), então sei bem o que é fazer
 
 **Tem mais:** [Nativy](https://github.com/Erickson45/nativy), tradução simultânea com IA para chamadas, e [Simplify](https://github.com/Erickson45/Simplify), uma landing page em HTML, CSS e JavaScript puros.
 
-## 🛠️ Com o que eu trabalho
+## 🎒 Inventário
+
+<img src="assets/inventario.gif" alt="Inventário de RPG com seis itens: espada de Python, radar Zabbix, navio Docker, grimório da IA local, timão Kubernetes e baú PostgreSQL." width="100%"/>
 
 | Área | Ferramentas |
 |---|---|
@@ -88,14 +96,14 @@ Comecei na linha de frente (suporte, redes e NOC), então sei bem o que é fazer
 
 📚 **Estudando agora:** Kubernetes (CKA), Terraform e CI/CD com GitHub Actions.
 
-## 🎤 Palestras e Comunidade
+## 🎤 Palestras e comunidade
 
 * **TDC Community** (out/2026) — workshop *"IA Todos os Dias: Agentes, Automações e Produtividade na Vida Real"*
 * **Meetup Tec Group** (jan/2026) — *"Introdução à IA para Desenvolvedores: Do Código ao Neurônio"* · [assistir no YouTube](https://www.youtube.com/watch?v=fWiAQzqXwFU)
 * **Brisanet e Softplan** — palestra de IA para 50 profissionais e treinamento interno para 12 colegas
 * **Instituto TIVIT** — mentoria voluntária de jovens no início da carreira em tecnologia
 
-## 🧠 Trajetória
+## 📜 Fases anteriores
 
 <details>
 <summary><b>Experiência: do suporte à automação, desde 2019</b></summary>
